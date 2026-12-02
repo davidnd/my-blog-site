@@ -601,3 +601,18 @@ h3 {
     font-size: 18px;
   }
 }
+
+/* App Store badge at the end of an app post */
+.app-download {
+  margin: 1rem 0 2rem;
+}
+.app-download a {
+  display: inline-block;
+  text-decoration: none;
+}
+.app-download img {
+  display: block;
+  height: 48px;
+  width: auto;
+  margin: 0;
+}
